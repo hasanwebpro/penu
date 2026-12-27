@@ -1,0 +1,12 @@
+node_modules/
+.tools/
+.mysql/
+dist/
+.env
+outbox/
+uploads/
+*.zip
+*.log
+.vite/
+e2e-results.json
+.DS_Store
